@@ -1,8 +1,15 @@
 # Chassis
 ## Actuators
+* Left Front SparkMax / Neo
+* Right Front SparkMax / Neo
+* Left Rear SparkMax / Neo
+* Right Rear SparkMax / Neo
 ## Sensors
-## Actuators
-## Sensors
+* Integral encoders in the Neos
+* Left SRX Mag Encoder
+* Right SRX Mag Encoder
+* Front IR Sensor
+* NavX
 # Elevator
 ## Actuators
 ## Sensors
